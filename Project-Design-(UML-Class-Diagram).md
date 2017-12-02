@@ -1,1 +1,1 @@
-[Soccer360 - UML Class Diagram](https://github.com/sushil-thasale/soccer-360/blob/master/ProjectDocs/Class-Diagram-PDF.pdf)
+[Soccer-360 - UML Class Diagram](https://github.com/sushil-thasale/soccer-360/blob/master/ProjectDocs/Class-Diagram-PDF.pdf)
