@@ -37,3 +37,28 @@
 2. Select 'following' button to get a list of users followed by that user.
 3. Select 'followers' button to get a list of followers of that user.
 
+* ### A user related to a domain object
+1. From User's home page, click on 'Add Favorties'. It would navigate to 'Update Favorites' page.
+2. On that page, you can update the list of followed soccer leagues, teams and players.
+3. To add a favorite player, select '+' button, which would navigate you to 'Search' page.
+4. On search page, from the dropdown menu, select the type of object you are looking for. Select 'player' if you are looking for a player.
+5. Type the player name and select 'Go'.
+6. This would provide a list all the matching players.
+7. Check the boxes againt the player names, in order to follow them.
+8. Similar steps can be followed for adding leagues and teams to favorites list.
+
+* ### A domain object related to another domain object
+1. Search for you favorite league and navigate to the league profile.
+2. Select 'Standings' tab to get the latest standings of that league.
+3. Standings tab, list all the teams playing in that league.
+4. Similariy, you can navigate to team details page and clic on 'Squad' tab.
+5. The Squad tab would all the players playing for that team.
+
+## Tests for Critic (username/password - bob/bob):
+* ### Applying for critic
+1. If you are a registered user, then you can apply for a critic role by send a request to the admin.
+2. Request can be sent by clicking the 'Apply for Critic!' button on the user home page.
+3. A user can become a critic only if his/her request is approved by the admin.
+
+* ### Writing News/Analysis/Reviews
+1. 
