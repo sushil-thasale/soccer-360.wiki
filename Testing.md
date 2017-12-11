@@ -61,4 +61,54 @@
 3. A user can become a critic only if his/her request is approved by the admin.
 
 * ### Writing News/Analysis/Reviews
-1. 
+1. Navigate to league/team/player profile page.
+2. Select 'News' tab.
+3. On the News tab, select 'Post New Reviews' button to create a new post about that item.
+4. Now you would be navigated to 'Create Post' page.
+5. On that page you can provide a title, images url, youtube url and detailed analysis.
+6. Select 'Post' to create the post.
+7. Select 'Cancel' to cancel the post.
+8. Clicking on 'Post' or 'Cancel' would navigate you to that item's profile page.
+9. Now navigate to 'News' tab to view a list of reviews on that item.
+10. Click on news link, to see a details news.
+
+* ### Editing or Deleting News/Analysis/Reviews
+1. Navigate to league/team/player profile page and select 'News' tab.
+2. If the news were created by you, then the system would give you the option to edit/delete the post.
+3. Select the 'cog' againt the news title to edit the post.
+4. This would navigate you to 'Review Edit' page.
+5. After making the changes, select 'Update' to update the changes.
+6. Select 'Cancel' to cancel editing.
+
+## Tests for Admin (username/password - admin/admin):
+* ### List all users (not critics!)
+1. Login as admin using the given username and password.
+2. Once you login, you would be navigated to Admin home page.
+3. On the left side bar, select 'User' button, to list all the users in the system.
+
+* ### Delete a user
+1. Navigate to users list.
+2. Select 'X' button to remove the user from the system.
+
+* ### List all critics
+1. Login as admin using the given username and password.
+2. Once you login, you would be navigated to Admin home page.
+3. On the left side bar, select 'Critics' button, to list all the users in the system.
+
+* ### Demote/Delete a critic
+1. Navigate to critics list.
+2. Select 'Remove' button to remove the critic from the system.
+3. Select 'Demote' button to demote the critic to a normal user.
+
+* ### List all pending requests
+1. Login as admin using the given username and password.
+2. Once you login, you would be navigated to Admin home page.
+3. On the left side bar, select 'Pending Requests' button, to list all the requests from users to become a critic.
+
+* ### Promote a user to critic
+1. Navigate to 'Pending Requests' page.
+2. Select to 'Accept' to promote the user to critic.
+
+* ### Delete request
+1. Navigate to 'Pending Requests' page.
+2. Select to 'Reject' to delete the request.
